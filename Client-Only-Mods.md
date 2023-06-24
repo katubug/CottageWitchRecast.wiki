@@ -19,3 +19,17 @@ These mods are ones which can be removed from the modpack while still allowing y
 - Equipment Compare
 - Extreme Sound Muffler
 - FancyMenu
+- Farsight
+- Health Overlay
+- ItemZoom
+- Lightspeed
+- Magnesium/Rubidium Extras
+- Mouse Tweaks
+- My Server is Compatible
+- Notes
+- Oculus
+- Overloaded Armor Bar
+- Rubidium
+- Sound Physics Remastered
+- Tips
+- Toast Control
