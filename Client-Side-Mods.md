@@ -1,0 +1,21 @@
+These mods are ones which can be removed from the modpack while still allowing you to connect to a server of the same version. Additionally, they should not be present on a server, or they may cause issues.
+
+- AppleSkin
+- Better Advancements
+- Better F3 Plus
+- Better FPS - Render Distance
+- Better Tags
+- Catalogue?
+- Configured?
+- ConnectedTexturesMod
+- Controlling
+- CraftPresence
+- Custom FOV
+- Ding
+- Drippy Loading Screen
+- Effective
+- Entity Collision FPS Fix
+- Entity Culling
+- Equipment Compare
+- Extreme Sound Muffler
+- FancyMenu
