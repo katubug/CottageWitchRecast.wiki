@@ -65,7 +65,8 @@
 * Brewing Stand GUI: https://www.curseforge.com/minecraft/texture-packs/in-game-brewing-guide
 * Boss Bars HUD: https://www.curseforge.com/minecraft/texture-packs/fancy-boss-bars
 * Ender Eyes: https://www.curseforge.com/minecraft/texture-packs/blinking-ender-eyes
-* Armor: https://www.planetminecraft.com/texture-pack/custom-armors-by-liet/
+* Armor (all except netherite): https://www.planetminecraft.com/texture-pack/custom-armors-by-liet/
+* Netherite Armor: https://modrinth.com/resourcepack/stefansarmorsnitems
  
 ## Entities:
 
@@ -79,6 +80,7 @@
 * Building Gadgets: https://www.curseforge.com/minecraft/texture-packs/building-gadgets-create-like/screenshots
 * Aquaculture: https://www.planetminecraft.com/texture-pack/aquaculture-updated/
 * Yellow and Grey Create Valves: https://www.planetminecraft.com/texture-pack/create-brass-amp-andesite-valves/
+* Gilded Netherite Armor: https://www.planetminecraft.com/texture-pack/custom-armors-by-liet/
 
 -------------------
 
