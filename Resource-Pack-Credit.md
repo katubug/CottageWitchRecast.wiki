@@ -1,6 +1,3 @@
-This isn't included in the pack, but I recommend it!
-* GUI: https://www.planetminecraft.com/texture-pack/overgrown-flowery-gui/
-
 # Vanilla Resource Packs:
 
 ## Nature:
