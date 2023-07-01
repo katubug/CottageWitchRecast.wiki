@@ -9,3 +9,5 @@ In these pages, you'll find information about Cottage Witch: Recast for Minecraf
 - [Server-Only Performance Mods](https://github.com/katubug/CottageWitchRecast/wiki/Server-Only-Mods) (not included with the pack but recommended)
 
 - [Chipped Workbenches Guide](https://github.com/katubug/CottageWitchRecast/wiki/Chipped-Workbench-Guide)
+
+- [Differences Between Cottage Witch 1 and Cottage Witch Recast](https://github.com/katubug/CottageWitchRecast/wiki/Differences-Between-Cottage-Witch-original-and-Recast)
