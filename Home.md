@@ -11,3 +11,5 @@ In these pages, you'll find information about Cottage Witch: Recast for Minecraf
 - [Chipped Workbenches Guide](https://github.com/katubug/CottageWitchRecast/wiki/Chipped-Workbench-Guide)
 
 - [Differences Between Cottage Witch 1 and Cottage Witch Recast](https://github.com/katubug/CottageWitchRecast/wiki/Differences-Between-Cottage-Witch-original-and-Recast)
+
+- [Patch notes from 0.1 to 1.0](https://github.com/katubug/CottageWitchRecast/wiki/Patch-Notes-from-0.1-to-1.0)
