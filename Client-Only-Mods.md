@@ -5,11 +5,10 @@ These mods are ones which can be removed from the modpack while still allowing y
 - Better F3 Plus
 - Better FPS - Render Distance
 - Better Tags
-- Catalogue?
-- Configured?
-- ConnectedTexturesMod
+- Catalogue
 - Controlling
 - CraftPresence
+- CTM ConnectedTexturesMod
 - Custom FOV
 - Ding
 - Drippy Loading Screen
