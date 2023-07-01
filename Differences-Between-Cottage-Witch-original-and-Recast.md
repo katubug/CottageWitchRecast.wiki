@@ -1,4 +1,6 @@
-So, what's different between Cottage Witch and Cottage Witch: Recast? The following is a general list of mod and behavior changes between Cottage Witch 1.15.3 and Cottage Witch: Recast 1.0.1 -
+So, what's different between Cottage Witch and Cottage Witch: Recast? The following is a general list of mod and behavior changes between Cottage Witch 1.15.3 and Cottage Witch: Recast 1.0.1. It provides a broad overview of what's changed and what's stayed the same.
+
+If you'd like a closer look at more specific differences, please check out [the patch notes from 0.1 to 1.0](https://github.com/katubug/CottageWitchRecast/wiki/Patch-Notes-from-0.1-to-1.0)
 
 ## Mod Differences:
 + Let's Do Meadow (NEW)
