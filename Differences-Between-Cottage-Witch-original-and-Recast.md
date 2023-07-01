@@ -305,3 +305,18 @@ So, what's different between Cottage Witch and Cottage Witch: Recast? The follow
 - Yung's Better Mineshafts
 - ~~Yung's Better Nether Fortresses~~
 - Yung's Better Witch Huts
+
+## Gameplay Differences:
+- Removed all Quests and Rewards relating to removed mods.
+- Updated existing quests to include new items (such as the Flower Collection quests, new crops quests and so on).
+- Added quests for newly added mods, as well as for some existing ones.
+- Added new reward tables for various categories, as well as adjusted weights of existing ones.
+- Deleted the "Deep Dark" category in quests, as most quests relied on Deeper and Darker.
+- Redid quite a lot of the Create section, thanks in large part to StormCountTwo!
+- Added new tooltips for Lily Pads and Mushrooms so they're searchable in JEI alongside food, light sources, flowers, and plants.
+- Disabled duplicate items for Green Tea, Cherries, Venison, and more to ensure players only get one type.
+- Completely overhauled the spawning of every creature in the modpack, to ensure that none are too rare or obscenely common.
+- Reskinned "Nutritional Balance" to refer to nutrient categories as concepts like "Wit" or "Courage" rather than food types, to avoid issues with negative food associations. Additionally, disabled all negative effects from both overeating and undereating, to ensure that people can ignore the mechanic if they dislike it.
+- Configured drop rates and such from Majrusz' Accessories mods, as items like Boosters were dropping too frequently, and Lucky Rocks were too strong.
+- Strongly altered a lot of Aquaculture so that the fish are now compatible with Farmer's Delight, spawn rates are reasonable, Neptunium is heavily nerfed, and so on.
+- Altered some worldgen: Meadow's salt generates in all biomes now. Pickerelweed and Beach Grass are no longer spammed.
