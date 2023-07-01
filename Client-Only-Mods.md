@@ -22,6 +22,7 @@ These mods are ones which can be removed from the modpack while still allowing y
 - Health Overlay
 - ItemZoom
 - Lightspeed
+- Loot Beams
 - Magnesium/Rubidium Extras
 - Mouse Tweaks
 - My Server is Compatible
