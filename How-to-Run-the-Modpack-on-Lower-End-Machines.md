@@ -4,6 +4,8 @@ Firstly, install the pack. Then, you'll want to click the three dots next to the
 
 Here is a list of mods which you can safely delete without losing access to quests and without breaking any scripts. **Keep in mind** that these may not all be *worth* removing, as many of them are small or provide performance boosts. Make sure to look at each mod before deciding to remove it. You can also remove [https://github.com/katubug/CottageWitchRecast/wiki/Client-Only-Mods](any of the mods on this list).
 
+**Some mods have datapacks associated with them, and if you remove the mod, you _must_ also remove the datapack!** To remove the datapacks, you must go into the `/kubejs/data/` folder and look for the folder with the mod name, then delete that folder.
+
 - Another Furniture
 - Beautify
 - Chipped
@@ -11,7 +13,7 @@ Here is a list of mods which you can safely delete without losing access to ques
 - Chalk
 - Charm of Undying
 - Chef's Delight
-- ChoiceTheorem's Overhauled Villages
+- ChoiceTheorem's Overhauled Villages (and included datapack, in the folder "ctov")
 - Cluttered
 - Connected Glass
 - Cosmetic Armor Reworked
@@ -24,7 +26,7 @@ Here is a list of mods which you can safely delete without losing access to ques
 - Drippy Loading Screen
 - Easy Anvils
 - Easy Magic
-- Explorify
+- Explorify (and included datapack)
 - Fairy Lights
 - FancyMenu
 - Fantasy's Furniture
@@ -34,7 +36,7 @@ Here is a list of mods which you can safely delete without losing access to ques
 - Friends and Foes: Flowery Mooblooms
 - GravelMiner
 - Incendium
-- Integrated Stronghold
+- Integrated Stronghold (and included datapack)
 - Jump Over Fences
 - KleeSlabs
 - Lootr
@@ -53,8 +55,8 @@ Here is a list of mods which you can safely delete without losing access to ques
 - Simple Voice Chat
 - Sooty Chimneys
 - Starter Kit
-- Structory
-- Structory: Towers
+- Structory (and included datapack)
+- Structory: Towers (and included datapack)
 - Terralith/Terralith Sapling Growth/Treeplacer
 - Too Many Glyphs
 - Trash Cans
