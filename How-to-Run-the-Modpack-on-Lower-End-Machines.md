@@ -6,13 +6,6 @@ Here is a list of mods which you can safely delete without losing access to ques
 
 **Some mods have datapacks associated with them, and if you remove the mod, you _must_ also remove the datapack!** To remove the datapacks, you must go into the `/kubejs/data/` folder and look for the folder with the mod name, then delete that folder.
 
-**If you receive an error that says:**
-```
-[08:20:58] [ERROR] ! Error occurred while handling event 'MoreJSEvents.registerPotionBrewing': java.lang.IllegalArgumentException: Top input must have at least one item
-[08:20:58] [ERROR] ! java.lang.IllegalArgumentException: Top input must have at least one item
-```
-You also need to delete the file `/kubejs/startup_scripts/brewing.js`.
-
 - Another Furniture
 - Beautify
 - Chipped
@@ -73,3 +66,10 @@ You also need to delete the file `/kubejs/startup_scripts/brewing.js`.
 - Xaero's Minimap
 
 Once you've got the mod list set to your satisfaction, you can also turn to the **ResourcePacks**. These are especially heavy on performance, so I **highly recommend deleting them straight from the folder if you do not want them**. You can find the folder in your Options > Resourcepacks > Open Folder.
+
+**If you receive an error that says:**
+```
+[08:20:58] [ERROR] ! Error occurred while handling event 'MoreJSEvents.registerPotionBrewing': java.lang.IllegalArgumentException: Top input must have at least one item
+[08:20:58] [ERROR] ! java.lang.IllegalArgumentException: Top input must have at least one item
+```
+You also need to delete the file `/kubejs/startup_scripts/brewing.js`.
