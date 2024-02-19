@@ -1,6 +1,25 @@
-# Vanilla Resource Packs:
+# What Resource Packs Should I Enable?
+We recommend you enable all resource packs except for the following:
 
-## Nature:
+Black Icons
+Mojang Textures (mooblooms)
+No Buds (mooblooms)
+No Grass Block (mooblooms)
+Classic Icons
+Create Legacy Copper
+Katu's Carpets (you can add this if you want)
+High Contrast
+Meadow/Optifine Support
+Programmer Art
+Darker Ropes
+White Icons
+
+***
+# Resource Pack Credit
+
+## Vanilla Resource Packs:
+
+### Nature:
 
 * 3D Dripstone: https://www.curseforge.com/minecraft/texture-packs/dripstone-3d
 * 3D Snow and Amethyst: https://www.planetminecraft.com/texture-pack/xksp-naturalize/
@@ -23,7 +42,7 @@
 * Sweet Berry Bushes: https://www.planetminecraft.com/texture-pack/3d-sweet-berry-bushes/
 * Spore Blossom: https://www.curseforge.com/minecraft/texture-packs/enhanced-blossom
  
-## Decoration:
+### Decoration:
 
 * Paintings: https://www.planetminecraft.com/texture-pack/viaven-s-custom-paintings/ and https://www.planetminecraft.com/texture-pack/custom-paintings-by-sugrcube/
 * Carpets: https://www.planetminecraft.com/texture-pack/buul0chka-s-carpets-pack/
@@ -37,7 +56,7 @@
 * Iron Door and Trapdoor: https://www.planetminecraft.com/texture-pack/pluvia-s-doors-pack/
 * Fences and Gates: https://www.curseforge.com/minecraft/texture-packs/polystash/files
 
-## Blocks:
+### Blocks:
 
 * Ladders: https://www.planetminecraft.com/texture-pack/rope-ladders-with-vines/
 * Shulker (Default, Yellow, Light Gray, Cyan, Magenta, Light Blue, Blue, Brown): https://www.planetminecraft.com/texture-pack/unique-shulker-skins/
@@ -55,7 +74,7 @@
 * Spawners: https://www.planetminecraft.com/texture-pack/golden-spawners/
 * Stripped Logs: https://modrinth.com/resourcepack/os-carved-wood
 
-## Items:
+### Items:
 
 * Bread: https://www.planetminecraft.com/texture-pack/breadier-bread/
 * Dyes: https://www.planetminecraft.com/texture-pack/different-dyes/
@@ -69,14 +88,14 @@
 * Armor (all except netherite): https://www.planetminecraft.com/texture-pack/custom-armors-by-liet/
 * Netherite Armor: https://modrinth.com/resourcepack/stefansarmorsnitems
  
-## Entities:
+### Entities:
 
 * Witches: https://www.planetminecraft.com/texture-pack/mushroomwitch/
 * Slimes: https://www.planetminecraft.com/texture-pack/mushroom-slimes/
 * Striders: https://www.planetminecraft.com/texture-pack/the-cutest-striders/
  
 
-# Modded Resource Packs:
+## Modded Resource Packs:
 
 * Building Gadgets: https://www.curseforge.com/minecraft/texture-packs/building-gadgets-create-like/screenshots
 * Aquaculture: https://www.planetminecraft.com/texture-pack/aquaculture-updated/
