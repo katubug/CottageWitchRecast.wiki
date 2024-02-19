@@ -1,18 +1,18 @@
 # What Resource Packs Should I Enable?
 We recommend you enable all resource packs except for the following:
 
-Black Icons
-Mojang Textures (mooblooms)
-No Buds (mooblooms)
-No Grass Block (mooblooms)
-Classic Icons
-Create Legacy Copper
-Katu's Carpets (you can add this if you want)
-High Contrast
-Meadow/Optifine Support
-Programmer Art
-Darker Ropes
-White Icons
+* Black Icons
+* Mojang Textures (mooblooms)
+* No Buds (mooblooms)
+* No Grass Block (mooblooms)
+* Classic Icons
+* Create Legacy Copper
+* Katu's Carpets (you can add this if you want)
+* High Contrast
+* Meadow/Optifine Support
+* Programmer Art
+* Darker Ropes
+* White Icons
 
 ***
 # Resource Pack Credit
