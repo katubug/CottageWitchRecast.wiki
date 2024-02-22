@@ -14,6 +14,8 @@ We recommend you enable all resource packs except for the following:
 * Darker Ropes
 * White Icons
 
+The order in which you enable the resourcepacks should not matter, as they are edited to be compatible with one another.
+
 ***
 # Resource Pack Credit
 
